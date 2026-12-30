@@ -29,37 +29,73 @@
    "id": "P03",
    "what": "Konark wheel",
    "kind": "photo",
-   "commons": "File:Konark Sun Temple wheel.jpg"
+   "commons": "File:Konark Sun Temple wheel.jpg",
+   "file": "P03.jpg",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Konark_Sun_Temple_wheel.jpg",
+   "license_ok": true
   },
   {
    "id": "P04",
    "what": "Jagannath Temple, Puri",
    "kind": "photo",
-   "commons": "File:Jagannath Temple, Puri 07.jpg"
+   "commons": "File:Jagannath Temple, Puri 07.jpg",
+   "file": "P04.jpg",
+   "credit": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jagannath_Temple,_Puri_07.jpg",
+   "license_ok": true
   },
   {
    "id": "P05",
    "what": "Irrawaddy dolphin (species photo, not Chilika)",
    "kind": "photo",
-   "commons": "File:Irrawaddy Dolphin (Orcaella brevirostris) (15223163534).jpg"
+   "commons": "File:Irrawaddy Dolphin (Orcaella brevirostris) (15223163534).jpg",
+   "file": "P05.jpg",
+   "credit": "Bernard DUPONT from FRANCE",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Irrawaddy_Dolphin_(Orcaella_brevirostris)_(15223163534).jpg",
+   "license_ok": true
   },
   {
    "id": "P06",
    "what": "Odisha rasagola",
    "kind": "photo",
-   "commons": "File:Odisha ra Rasagola.jpg"
+   "commons": "File:Odisha ra Rasagola.jpg",
+   "file": "P06.jpg",
+   "credit": "Subhransuphotography",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Odisha_ra_Rasagola.jpg",
+   "license_ok": true
   },
   {
    "id": "P07",
    "what": "Puri Rath Yatra",
    "kind": "photo",
-   "commons": "File:Puri Ratha Yatra.jpg"
+   "commons": "File:Puri Ratha Yatra.jpg",
+   "file": "P07.jpg",
+   "credit": "Krupasindhu Muduli",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Puri_Ratha_Yatra.jpg",
+   "license_ok": true
   },
   {
    "id": "P08",
    "what": "Habalikhati Island turtle site",
    "kind": "photo",
-   "commons": "File:Habalikhati Island Turtle Site.jpg"
+   "commons": "File:Habalikhati Island Turtle Site.jpg",
+   "file": "P08.jpg",
+   "credit": "Subhrasingh",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Habalikhati_Island_Turtle_Site.jpg",
+   "license_ok": true
   }
  ]
 }

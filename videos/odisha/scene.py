@@ -25,20 +25,20 @@ def build_film(doc):
 
     def pin(m, place, t, side="left"):
         x, y = m.place(place)
-        film.add(XMarker(x, y, place.upper(), t, side=side, size=1.8, label_size=230, label_rgb=(24, 22, 20), shadow=False))
+        film.add(XMarker(x, y, place.upper(), t, side=side, size=1.8, label_size=160, label_rgb=(24, 22, 20), shadow=False))
 
     # 1 black tiger
     h = photo("P01", 0, 3500, 0.15)
-    title("ODISHA", 0, -h / 2 - 450, 0.2, 1100)
+    title("ODISHA", 0, -h / 2 - 450, 0.2, 850)
     film.add(Stamp("BLACK TIGER", 500, h / 2 + 100, size=360, t_in=W(1, "black") - 0.05))
     # 2 map
     m = odisha(1, -1)
-    title("SIMILIPAL", 1, -2500, L(2), 700)
+    title("SIMILIPAL", 1, -2500, L(2), 600)
     pin(m, "Similipal", W(2, "Similipal") + 0.2)
-    title("ONLY KNOWN WILD POPULATION", 1, 2500, W(2, "only"), 290, WHITE)
+    title("ONLY KNOWN WILD POPULATION", 1, 2500, W(2, "only"), 200, WHITE)
     # 3-4 Konark
     h = photo("P02", 2, 3100, L(3) - 0.1, rot=0.8)
-    title("KONARK", 2, -h / 2 - 650, L(3), 850)
+    title("KONARK", 2, -h / 2 - 650, L(3), 750)
     title("13TH CENTURY", 2, -h / 2 - 200, W(3, "temple"), 300, WHITE)
     h = photo("P03", 3, 3500, L(4) - 0.2, rot=-1.2)
     film.add(Counter(P[3][0], P[3][1] - h / 2 - 350, 1100, 24, W(4, "twenty") - 0.1, dur=0.9, rgb=GOLD))
@@ -46,33 +46,33 @@ def build_film(doc):
     # 5-6 Puri
     h = photo("P04", 4, 2900, L(5) - 0.2)
     title("PURI", 4, -h / 2 - 300, L(5), 900)
-    title("A NEW FLAG. DAILY.", 4, h / 2 + 500, W(5, "every"), 390)
+    title("A NEW FLAG. DAILY.", 4, h / 2 + 500, W(5, "every"), 310)
     h = photo("P07", 5, 3500, L(6) - 0.2, rot=1.0)
-    title("RATH YATRA", 5, -h / 2 - 400, W(6, "Rath"), 700)
-    title("REBUILT EVERY YEAR", 5, h / 2 + 600, W(6, "new"), 390)
+    title("RATH YATRA", 5, -h / 2 - 400, W(6, "Rath"), 540)
+    title("REBUILT EVERY YEAR", 5, h / 2 + 600, W(6, "new"), 300)
     # 7 Chilika (the dolphin photo is not from Chilika, so it says so)
     h = photo("P05", 6, 3300, L(7) - 0.2, rot=-0.8, dy=-900, label="SPECIES PHOTO")
-    title("CHILIKA", 6, -900 - h / 2 - 400, L(7), 800)
-    m = odisha(6, L(7), dy=2000)
-    pin(m, "Chilika", W(7, "dolphins") - 0.2, "right")
+    title("CHILIKA", 6, -900 - h / 2 - 400, L(7), 700)
+    m = odisha(6, L(7), dy=2300)
+    pin(m, "Chilika", W(7, "dolphins") - 0.2, "left")
     # 8 turtles
-    h = photo("P08", 7, 3500, L(8) - 0.2, rot=0.8)
-    title("OLIVE RIDLEY", 7, -h / 2 - 400, W(8, "turtles"), 660)
+    h = photo("P08", 7, 3500, L(8) - 0.2, rot=0.8, label="HABALIKHATI NESTING SITE")
+    title("OLIVE RIDLEY", 7, -h / 2 - 400, W(8, "turtles"), 450)
     title("MASS NESTING", 7, h / 2 + 650, W(8, "nest"), 460)
     # 9 hockey: card only, no free photo of the Rourkela stadium
     x, y = P[8]
     film.add(Card(x, y, 3400, 3000, L(9) - 0.1, title="ROURKELA", lines=["Birsa Munda Hockey Stadium", "Guinness World Record"],
-                  accent=GOLD, title_size=520, body_size=200))
+                  accent=GOLD, title_size=440, body_size=200))
     film.add(Counter(x, y + 900, 800, 20011, W(9, "biggest") - 0.1, dur=1.2, rgb=INK))
     title("SEATS", 8, 1350, W(9, "seated"), 300, INK)
     # 10 rasagola
     h = photo("P06", 9, 3500, L(10) - 0.2, rot=-0.8)
-    title("RASAGOLA", 9, -h / 2 - 400, L(10), 760)
+    title("RASAGOLA", 9, -h / 2 - 400, L(10), 600)
     film.add(Stamp("GI TAG · 2019", P[9][0] + 300, P[9][1] + h / 2 + 250, size=380, t_in=W(10, "tag") - 0.1))
     # 11 language province
     odisha(10, L(11) - 0.3, dy=800)
-    title("1936", 10, -1800, W(11, "nineteen") - 0.1, 1700)
-    title("1 APRIL", 10, -3250, W(11, "nineteen") + 0.2, 340, WHITE)
+    title("1936", 10, -1500, W(11, "nineteen") - 0.1, 1450)
+    title("1 APRIL", 10, -2850, W(11, "nineteen") + 0.2, 340, WHITE)
     title("ODIA", 10, 3300, W(11, "Odia") - 0.1, 850)
 
     # camera: land on each station just after its line starts, drift until the line ends
