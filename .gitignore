@@ -5,3 +5,5 @@ videos/*/audio/takes/
 videos/*/assets/prep/
 videos/*/assets/data/
 videos/*/audio/*.wav
+videos/*/audio/lines/
+videos/*/audio/trimmed/
