@@ -17,7 +17,13 @@
    "id": "P02",
    "what": "Konark Sun Temple",
    "kind": "photo",
-   "commons": "File:Sun Temple Main Structure, Konark, Orissa.jpg"
+   "commons": "File:Sun Temple Main Structure, Konark, Orissa.jpg",
+   "file": "P02.jpg",
+   "credit": "Subhrajyoti07",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sun_Temple_Main_Structure,_Konark,_Orissa.jpg",
+   "license_ok": true
   },
   {
    "id": "P03",
