@@ -1,5 +1,59 @@
 {
  "grade": "natural",
- "photos": [],
- "recreations": []
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Black tiger, Similipal",
+   "kind": "photo",
+   "commons": "File:Black Tiger resting at Simlipal National Park.jpg",
+   "file": "P01.jpg",
+   "credit": "Government of Odisha",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_Tiger_resting_at_Simlipal_National_Park.jpg",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Konark Sun Temple",
+   "kind": "photo",
+   "commons": "File:Sun Temple Main Structure, Konark, Orissa.jpg"
+  },
+  {
+   "id": "P03",
+   "what": "Konark wheel",
+   "kind": "photo",
+   "commons": "File:Konark Sun Temple wheel.jpg"
+  },
+  {
+   "id": "P04",
+   "what": "Jagannath Temple, Puri",
+   "kind": "photo",
+   "commons": "File:Jagannath Temple, Puri 07.jpg"
+  },
+  {
+   "id": "P05",
+   "what": "Irrawaddy dolphin (species photo, not Chilika)",
+   "kind": "photo",
+   "commons": "File:Irrawaddy Dolphin (Orcaella brevirostris) (15223163534).jpg"
+  },
+  {
+   "id": "P06",
+   "what": "Odisha rasagola",
+   "kind": "photo",
+   "commons": "File:Odisha ra Rasagola.jpg"
+  },
+  {
+   "id": "P07",
+   "what": "Puri Rath Yatra",
+   "kind": "photo",
+   "commons": "File:Puri Ratha Yatra.jpg"
+  },
+  {
+   "id": "P08",
+   "what": "Habalikhati Island turtle site",
+   "kind": "photo",
+   "commons": "File:Habalikhati Island Turtle Site.jpg"
+  }
+ ]
 }

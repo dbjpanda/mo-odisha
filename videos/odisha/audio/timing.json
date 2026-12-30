@@ -1,0 +1,116 @@
+{
+  "total_duration": 52.362,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "In one Indian state, tigers come in black.",
+      "vo": "In one Indian state, tigers come in black.",
+      "start": 0.9,
+      "end": 3.333,
+      "duration": 2.433
+    },
+    {
+      "id": 2,
+      "scene": "T01_hook",
+      "caption": "Similipal holds the only known wild population of them on Earth.",
+      "vo": "Similipal holds the only known wild population of them on Earth.",
+      "start": 4.133,
+      "end": 7.674,
+      "duration": 3.541
+    },
+    {
+      "id": 3,
+      "scene": "T02_temples",
+      "caption": "At Konark, a whole temple was built as the Sun God's chariot.",
+      "vo": "At Konark, a whole temple was built as the Sun God's chariot.",
+      "start": 8.674,
+      "end": 12.157,
+      "duration": 3.482
+    },
+    {
+      "id": 4,
+      "scene": "T02_temples",
+      "caption": "It rides on twenty-four giant stone wheels.",
+      "vo": "It rides on twenty-four giant stone wheels.",
+      "start": 12.607,
+      "end": 15.137,
+      "duration": 2.53
+    },
+    {
+      "id": 5,
+      "scene": "T02_temples",
+      "caption": "In Puri, the temple flag is changed every single day.",
+      "vo": "In Puri, the temple flag is changed every single day.",
+      "start": 15.587,
+      "end": 18.823,
+      "duration": 3.236
+    },
+    {
+      "id": 6,
+      "scene": "T02_temples",
+      "caption": "And for Rath Yatra, three colossal wooden chariots are built new every year.",
+      "vo": "And for Rath Yatra, three colossal wooden chariots are built new every year.",
+      "start": 19.273,
+      "end": 23.391,
+      "duration": 4.118
+    },
+    {
+      "id": 7,
+      "scene": "T03_water",
+      "caption": "Chilika lagoon has the world's largest lagoon population of Irrawaddy dolphins.",
+      "vo": "Chilika lagoon has the world's largest lagoon population of Irrawaddy dolphins.",
+      "start": 24.391,
+      "end": 28.635,
+      "duration": 4.244
+    },
+    {
+      "id": 8,
+      "scene": "T03_water",
+      "caption": "And on Odisha's beaches, sea turtles arrive by the thousand to nest together.",
+      "vo": "And on Odisha's beaches, sea turtles arrive by the thousand to nest together.",
+      "start": 29.085,
+      "end": 33.377,
+      "duration": 4.292
+    },
+    {
+      "id": 9,
+      "scene": "T04_modern",
+      "caption": "Rourkela has the biggest fully seated hockey stadium in the world.",
+      "vo": "Rourkela has the biggest fully seated hockey stadium in the world.",
+      "start": 34.377,
+      "end": 37.716,
+      "duration": 3.339
+    },
+    {
+      "id": 10,
+      "scene": "T04_modern",
+      "caption": "Its rasagola has an official geographical tag of its own.",
+      "vo": "Its rasagola has an official geographical tag of its own.",
+      "start": 38.166,
+      "end": 41.272,
+      "duration": 3.106
+    },
+    {
+      "id": 11,
+      "scene": "T04_modern",
+      "caption": "And in 1936, it became a province drawn around a language: Odia.",
+      "vo": "And in nineteen thirty-six, it became a province drawn around a language: Odia.",
+      "start": 41.722,
+      "end": 46.526,
+      "duration": 4.804
+    },
+    {
+      "id": 12,
+      "scene": "T05_close",
+      "caption": "Black tigers were just the beginning.",
+      "vo": "Black tigers were just the beginning.",
+      "start": 47.526,
+      "end": 49.362,
+      "duration": 1.836
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+[
+ {
+  "id": 1,
+  "take": "T01_hook",
+  "start": 0.0,
+  "end": 2.765,
+  "speech_s": 2.22,
+  "letters": 33,
+  "lps": 14.89,
+  "text": "In one Indian state, tigers come in black.",
+  "flag": false
+ },
+ {
+  "id": 2,
+  "take": "T01_hook",
+  "start": 2.765,
+  "end": 6.699,
+  "speech_s": 3.55,
+  "letters": 53,
+  "lps": 14.92,
+  "text": "Similipal holds the only known wild population of them on Earth.",
+  "flag": false
+ },
+ {
+  "id": 3,
+  "take": "T02_temples",
+  "start": 0.0,
+  "end": 3.806,
+  "speech_s": 3.31,
+  "letters": 47,
+  "lps": 14.18,
+  "text": "At Konark, a whole temple was built as the Sun God's chariot.",
+  "flag": false
+ },
+ {
+  "id": 4,
+  "take": "T02_temples",
+  "start": 3.806,
+  "end": 6.987,
+  "speech_s": 2.53,
+  "letters": 35,
+  "lps": 13.82,
+  "text": "It rides on twenty-four giant stone wheels.",
+  "flag": false
+ },
+ {
+  "id": 5,
+  "take": "T02_temples",
+  "start": 6.987,
+  "end": 10.878,
+  "speech_s": 3.01,
+  "letters": 42,
+  "lps": 13.95,
+  "text": "In Puri, the temple flag is changed every single day.",
+  "flag": false
+ },
+ {
+  "id": 6,
+  "take": "T02_temples",
+  "start": 10.878,
+  "end": 15.377,
+  "speech_s": 3.89,
+  "letters": 62,
+  "lps": 15.93,
+  "text": "And for Rath Yatra, three colossal wooden chariots are built new every year.",
+  "flag": false
+ },
+ {
+  "id": 7,
+  "take": "T03_water",
+  "start": 0.0,
+  "end": 4.623,
+  "speech_s": 4.3,
+  "letters": 67,
+  "lps": 15.58,
+  "text": "Chilika lagoon has the world's largest lagoon population of Irrawaddy dolphins.",
+  "flag": false
+ },
+ {
+  "id": 8,
+  "take": "T03_water",
+  "start": 4.623,
+  "end": 9.289,
+  "speech_s": 4.1,
+  "letters": 62,
+  "lps": 15.11,
+  "text": "And on Odisha's beaches, sea turtles arrive by the thousand to nest together.",
+  "flag": false
+ },
+ {
+  "id": 9,
+  "take": "T04_modern",
+  "start": 0.0,
+  "end": 3.668,
+  "speech_s": 3.34,
+  "letters": 55,
+  "lps": 16.45,
+  "text": "Rourkela has the biggest fully seated hockey stadium in the world.",
+  "flag": false
+ },
+ {
+  "id": 10,
+  "take": "T04_modern",
+  "start": 3.668,
+  "end": 7.44,
+  "speech_s": 3.11,
+  "letters": 47,
+  "lps": 15.12,
+  "text": "Its rasagola has an official geographical tag of its own.",
+  "flag": false
+ },
+ {
+  "id": 11,
+  "take": "T04_modern",
+  "start": 7.44,
+  "end": 12.644,
+  "speech_s": 4.35,
+  "letters": 63,
+  "lps": 14.49,
+  "text": "And in 1936, it became a province drawn around a language: Odia.",
+  "flag": false
+ },
+ {
+  "id": 12,
+  "take": "T05_close",
+  "start": 0.0,
+  "end": 1.905,
+  "speech_s": 1.86,
+  "letters": 31,
+  "lps": 16.71,
+  "text": "Black tigers were just the beginning.",
+  "flag": false
+ }
+]
