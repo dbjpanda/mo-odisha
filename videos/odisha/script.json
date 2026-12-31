@@ -1,0 +1,55 @@
+{"title": "Odisha: Wait, Really?",
+ "takes": [
+  {"take": "T01_hook", "lines": [
+   {"id": 1, "text": "In one Indian state, tigers come in black.",
+    "spoken": "In one Indian state, tigers come in black.",
+    "hero": "photo: Similipal black tiger", "typed": "ODISHA", "gap_after": 0.8},
+   {"id": 2, "text": "Similipal holds the only known wild population of them on Earth.",
+    "spoken": "Similipal holds the only known wild population of them on Earth.",
+    "hero": "map of Odisha, pin on Similipal", "typed": "SIMILIPAL", "gap_after": 1.0}]},
+  {"take": "T02_temples", "lines": [
+   {"id": 3, "text": "At Konark, a whole temple was built as the Sun God's chariot.",
+    "spoken": "At Konark, a whole temple was built as the Sun God's chariot.",
+    "hero": "photo: Konark Sun Temple", "typed": "KONARK · 13TH CENTURY"},
+   {"id": 4, "text": "It rides on twenty-four giant stone wheels.",
+    "spoken": "It rides on twenty-four giant stone wheels.",
+    "hero": "photo: Konark wheel, counter rolls up", "typed": "24"},
+   {"id": 5, "text": "In Puri, the temple flag is changed every single day.",
+    "spoken": "In Puri, the temple flag is changed every single day.",
+    "hero": "photo: Jagannath temple and flag", "typed": "PURI"},
+   {"id": 6, "text": "And for Rath Yatra, three colossal wooden chariots are built new every year.",
+    "spoken": "And for Rath Yatra, three colossal wooden chariots are built new every year.",
+    "hero": "photo: Rath Yatra chariots", "typed": "RATH YATRA", "gap_after": 1.0}]},
+  {"take": "T03_water", "lines": [
+   {"id": 7, "text": "Chilika lagoon has the world's largest lagoon population of Irrawaddy dolphins.",
+    "spoken": "Chilika lagoon has the world's largest lagoon population of Irrawaddy dolphins.",
+    "hero": "photo: Irrawaddy dolphin, map pin", "typed": "CHILIKA"},
+   {"id": 8, "text": "And on Odisha's beaches, sea turtles arrive by the thousand to nest together.",
+    "spoken": "And on Odisha's beaches, sea turtles arrive by the thousand to nest together.",
+    "hero": "photo: olive ridley mass nesting", "typed": "OLIVE RIDLEY", "gap_after": 1.0}]},
+  {"take": "T04_modern", "lines": [
+   {"id": 9, "text": "Rourkela has the biggest fully seated hockey stadium in the world.",
+    "spoken": "Rourkela has the biggest fully seated hockey stadium in the world.",
+    "hero": "photo: Birsa Munda stadium, counter", "typed": "20,011 SEATS"},
+   {"id": 10, "text": "Its rasagola has an official geographical tag of its own.",
+    "spoken": "Its rasagola has an official geographical tag of its own.",
+    "hero": "photo: rasagola, stamp lands on tag", "typed": "GI TAG · 2019"},
+   {"id": 11, "text": "And in 1936, it became a province drawn around a language: Odia.",
+    "spoken": "And in nineteen thirty-six, it became a province drawn around a language: Odia.",
+    "hero": "the year set big over the map", "typed": "1 APRIL 1936", "gap_after": 1.0}]},
+  {"take": "T05_close", "lines": [
+   {"id": 12, "text": "Black tigers were just the beginning.",
+    "spoken": "Black tigers were just the beginning.",
+    "hero": "pull back: the whole board", "typed": ""}]}
+ ],
+ "fact_notes": [
+  "Similipal: only known wild breeding population of pseudo-melanistic tigers. roundglasssustain.com/species/black-tigers-similipal ; downtoearth.org.in",
+  "Konark: 13th century, sun god's chariot, UNESCO, 24 wheels. Verify on whc.unesco.org/en/list/246 before final.",
+  "Puri: flag changed daily by Chunara servitors. odishatv.in ; newsgram.com. The '18 years' legend is left out.",
+  "Rath Yatra: three chariots rebuilt every year. rathjatra.nic.in/chariots.html",
+  "Chilika: largest lagoonal population of Irrawaddy dolphins. india.mongabay.com/2018/03/...",
+  "Olive ridley mass nesting (arribada) in thousands to lakhs at Rushikulya and Gahirmatha; not every year at each site. downtoearth.org.in ; india.mongabay.com",
+  "Birsa Munda stadium: largest fully seated hockey stadium, 20,011 seats. guinnessworldrecords.com record 733507",
+  "Odisha Rasagola GI registered 29 July 2019 (West Bengal has its own, 2017). business-standard.com",
+  "1 April 1936: Orissa Province formed on linguistic basis. drishtiias.com ; impriindia.com"
+ ]}

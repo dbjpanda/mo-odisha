@@ -1,0 +1,3 @@
+{"maps":[{"name":"od","source":"https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson",
+ "projection":{"type":"equirect","lon0":84.4,"lat0":20.3},"keep":["Odisha"],
+ "places":{"Similipal":[21.85,86.35],"Konark":[19.89,86.09],"Puri":[19.81,85.82],"Chilika":[19.72,85.32],"Rushikulya":[19.38,85.07],"Rourkela":[22.23,84.86],"Bhubaneswar":[20.30,85.82]}}]}
